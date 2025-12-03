@@ -53,14 +53,14 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
       >
         <div className="h-16 flex items-center px-6 border-b border-sidebar-border">
           <Link href="/">
-            <a className="flex items-center gap-2 group">
+            <div className="flex items-center gap-2 group cursor-pointer">
               <div className="w-8 h-8 bg-sidebar-primary flex items-center justify-center text-sidebar-primary-foreground font-display font-bold text-lg rounded-none">
                 A
               </div>
               <span className="font-display font-bold text-lg tracking-tight text-sidebar-foreground">
                 Automade
               </span>
-            </a>
+            </div>
           </Link>
           <button 
             className="ml-auto lg:hidden text-sidebar-foreground"
@@ -75,9 +75,9 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             const isActive = location === item.href;
             return (
               <Link key={item.name} href={item.href}>
-                <a
+                <div
                   className={cn(
-                    "flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-none transition-colors",
+                    "flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-none transition-colors cursor-pointer",
                     isActive
                       ? "bg-sidebar-accent text-sidebar-accent-foreground border-l-2 border-sidebar-primary"
                       : "text-sidebar-foreground/70 hover:bg-sidebar-accent/50 hover:text-sidebar-foreground"
@@ -85,7 +85,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 >
                   <item.icon size={18} />
                   {item.name}
-                </a>
+                </div>
               </Link>
             );
           })}

@@ -43,23 +43,23 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="container flex items-center justify-between">
           {/* Logo */}
           <Link href="/">
-            <a className="flex items-center gap-2 group">
+            <div className="flex items-center gap-2 group cursor-pointer">
               <div className="w-10 h-10 bg-primary flex items-center justify-center text-white font-display font-bold text-2xl rounded-none group-hover:bg-accent transition-colors">
                 A
               </div>
               <span className="font-display font-bold text-xl tracking-tight text-foreground">
                 Automade
               </span>
-            </a>
+            </div>
           </Link>
 
           {/* Desktop Nav */}
           <nav className="hidden lg:flex items-center gap-8">
             {navLinks.map((link) => (
               <Link key={link.name} href={link.href}>
-                <a className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors font-display uppercase tracking-wide">
+                <div className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors font-display uppercase tracking-wide cursor-pointer">
                   {link.name}
-                </a>
+                </div>
               </Link>
             ))}
           </nav>
@@ -94,9 +94,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <nav className="flex flex-col gap-6">
             {navLinks.map((link) => (
               <Link key={link.name} href={link.href}>
-                <a className="text-2xl font-display font-bold text-foreground hover:text-primary border-b border-border pb-2">
+                <div className="text-2xl font-display font-bold text-foreground hover:text-primary border-b border-border pb-2 cursor-pointer">
                   {link.name}
-                </a>
+                </div>
               </Link>
             ))}
           </nav>
