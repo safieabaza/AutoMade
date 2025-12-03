@@ -44,12 +44,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           {/* Logo */}
           <Link href="/">
             <div className="flex items-center gap-2 group cursor-pointer">
-              <div className="w-10 h-10 bg-primary flex items-center justify-center text-white font-display font-bold text-2xl rounded-none group-hover:bg-accent transition-colors">
-                A
-              </div>
-              <span className="font-display font-bold text-xl tracking-tight text-foreground">
-                Automade
-              </span>
+              <img src="/logo.png" alt="Automade" className="h-10 w-auto object-contain" />
             </div>
           </Link>
 
@@ -125,12 +120,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="flex flex-col gap-6">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-background flex items-center justify-center text-foreground font-display font-bold text-xl rounded-none">
-                A
-              </div>
-              <span className="font-display font-bold text-xl tracking-tight text-background">
-                Automade
-              </span>
+              <img src="/logo.png" alt="Automade" className="h-8 w-auto object-contain brightness-0 invert" />
             </div>
             <p className="text-background/70 max-w-xs leading-relaxed">
               From Handmade to Automade. Intelligent automation that makes human effort optional in every facet of business.

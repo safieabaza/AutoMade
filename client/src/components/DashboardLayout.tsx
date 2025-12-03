@@ -54,12 +54,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         <div className="h-16 flex items-center px-6 border-b border-sidebar-border">
           <Link href="/">
             <div className="flex items-center gap-2 group cursor-pointer">
-              <div className="w-8 h-8 bg-sidebar-primary flex items-center justify-center text-sidebar-primary-foreground font-display font-bold text-lg rounded-none">
-                A
-              </div>
-              <span className="font-display font-bold text-lg tracking-tight text-sidebar-foreground">
-                Automade
-              </span>
+              <img src="/logo.png" alt="Automade" className="h-8 w-auto object-contain" />
             </div>
           </Link>
           <button 
