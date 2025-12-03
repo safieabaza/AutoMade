@@ -20,9 +20,20 @@ export default function Home() {
               From <span className="text-muted-foreground line-through decoration-accent decoration-4">Handmade</span><br />
               to <span className="text-primary">Automade.</span>
             </h1>
-            <p className="text-xl text-muted-foreground max-w-lg leading-relaxed border-l-2 border-accent/50 pl-6">
-              Intelligent automation that makes human effort optional in every facet of business and daily life.
-            </p>
+            <div className="border-l-4 border-primary pl-6 space-y-4">
+              <div>
+                <h3 className="text-sm font-mono uppercase tracking-wider text-primary font-bold mb-1">Vision</h3>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  To be the world's leading catalyst for automatic transformation, making human effort optional in every facet of business and daily life.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-sm font-mono uppercase tracking-wider text-accent font-bold mb-1">Mission</h3>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Automade is dedicated to engineering and deploying seamless, intelligent automation solutions that simplify complexity, eliminate redundancy.
+                </p>
+              </div>
+            </div>
             <div className="flex flex-wrap gap-4 pt-4">
               <Link href="/dashboard">
                 <Button size="lg" className="bg-accent hover:bg-accent/90 text-white font-display font-bold text-lg px-8 h-14 rounded-none shadow-lg shadow-accent/20 transition-transform hover:-translate-y-1">
